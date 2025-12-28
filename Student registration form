@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student registration form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+            margin: 15px;
+            background-color: white;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        ul {
+            list-style-type: square;
+        }
+        .card {
+            background: #ecf0f1;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 6px;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Uman Shahid</h1>
+    <p>Web Developer | HTML & CSS Learner</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate learner who is improving web development skills.
+        I enjoy creating simple and clean websites using HTML and CSS.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Basic JavaScript</li>
+        <li>GitHub Pages Hosting</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Personal CV Website</h3>
+        <p>A simple CV website made with HTML and CSS.</p>
+    </div>
+
+    <div class="card">
+        <h3>Multi-page Website</h3>
+        <p>Website with Home, About, and Contact pages linked together.</p>
+    </div>
+
+    <div class="card">
+        <h3>Practice Forms</h3>
+        <p>Login and registration forms using HTML form elements.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: uman@example.com</p>
+    <p>Phone: +92 300 0000000</p>
+</section>
+
+<footer>
+    <p>© 2025 Uman Shahid | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
