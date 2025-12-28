@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Registration Form</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; background:#f6f8fa; margin:0; padding:20px; }
+    .container { max-width:900px; margin:0 auto; background:white; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+    h1 { margin-top:0; }
+    form .row { display:flex; gap:16px; flex-wrap:wrap; }
+    label { display:block; font-weight:600; margin-bottom:6px; }
+    .field { flex:1 1 220px; min-width:220px; margin-bottom:14px; }
+    input[type="text"], input[type="email"], input[type="tel"], input[type="number"], input[type="password"], input[type="date"], select, textarea {
+      width:100%; padding:8px 10px; border:1px solid #d1d5db; border-radius:6px; box-sizing:border-box;
+    }
+    .small { flex:0 0 140px; }
+    .actions { text-align:right; margin-top:12px; }
+    button { background:#0366d6; color:white; border:none; padding:10px 16px; border-radius:6px; cursor:pointer; }
+    .inline { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .photo-preview { max-height:100px; display:block; margin-top:8px; border-radius:6px; }
+    .links { margin-top:18px; }
+    @media (max-width:560px) { .field { min-width:100%; } .small { min-width:48%; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Student Registration Form</h1>
+
+    <form id="studentForm" onsubmit="event.preventDefault(); alert('Form submitted (demo)');">
+      <div class="row">
+        <div class="field small">
+          <label for="roll">Roll Number</label>
+          <input id="roll" name="roll" type="text" placeholder="e.g. 2025-001" required>
+        </div>
+
+        <div class="field">
+          <label for="name">Student Name</label>
+          <input id="name" name="name" type="text" placeholder="Full name" required>
+        </div>
+
+        <div class="field">
+          <label for="father">Father's Name</label>
+          <input id="father" name="father" type="text" placeholder="Father's name">
+        </div>
+
+        <div class="field small">
+          <label for="date">Date</label>
+          <input id="date" name="date" type="date">
+        </div>
+
+        <div class="field small">
+          <label for="age">Age</label>
+          <input id="age" name="age" type="number" min="1" max="120">
+        </div>
+
+        <div class="field">
+          <label for="mobile">Mobile Number</label>
+          <input id="mobile" name="mobile" type="tel" placeholder="+92-3xx-xxxxxxx">
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com">
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password">
+        </div>
+
+        <div class="field">
+          <label>Gender</label>
+          <div class="inline">
+            <label><input type="radio" name="gender" value="male"> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Hobbies</label>
+          <div class="inline">
+            <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+            <label><input type="checkbox" name="hobbies" value="traveling"> Traveling</label>
+            <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+            <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+            <label><input type="checkbox" name="hobbies" value="gaming"> Gaming</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="department">Department</label>
+          <select id="department" name="department">
+            <option value="">-- select department --</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Electrical Engineering</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="course">Course</label>
+          <select id="course" name="course">
+            <option value="">-- select course --</option>
+            <option>Web Development</option>
+            <option>App Development</option>
+            <option>Data Science</option>
+            <option>Cyber Security</option>
+          </select>
+        </div>
+
+        <div class="field small">
+          <label for="semester">Semester</label>
+          <select id="semester" name="semester">
+            <option value="">-- select semester --</option>
+            <option>1st Semester</option>
+            <option>2nd Semester</option>
+            <option>3rd Semester</option>
+            <option>4th Semester</option>
+            <option>5th Semester</option>
+            <option>6th Semester</option>
+            <option>7th Semester</option>
+            <option>8th Semester</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="photo">Student Photo</label>
+          <input id="photo" name="photo" type="file" accept="image/*">
+          <img id="preview" class="photo-preview" alt="" style="display:none;">
+        </div>
+
+        <div class="field">
+          <label for="city">City</label>
+          <select id="city" name="city">
+            <option value="">-- select city --</option>
+            <option>Karachi</option>
+            <option>Lahore</option>
+            <option>Islamabad</option>
+            <option>Quetta</option>
+            <option>Peshawar</option>
+            <option>Faisalabad</option>
+            <option>Multan</option>
+            <option>Hyderabad</option>
+            <option>Sialkot</option>
+            <option>Gujranwala</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="country">Country</label>
+          <select id="country" name="country">
+            <option value="">-- select country --</option>
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>Bangladesh</option>
+            <option>Sri Lanka</option>
+            <option>Nepal</option>
+            <option>Afghanistan</option>
+            <option>China</option>
+            <option>Japan</option>
+            <option>South Korea</option>
+            <option>Indonesia</option>
+          </select>
+        </div>
+
+        <div class="field" style="flex:1 1 100%;">
+          <label for="address">Address</label>
+          <textarea id="address" name="address" rows="4" placeholder="Street, area, postal code..."></textarea>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+
+    <div class="links">
+      <h2>Useful Links</h2>
+      <p><a href="https://www.google.com" target="_blank" rel="noopener">Google</a><br>
+      <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+  </div>
+
+  <script>
+    // Preview uploaded photo
+    const photo = document.getElementById('photo');
+    const preview = document.getElementById('preview');
+    photo.addEventListener('change', () => {
+      const file = photo.files && photo.files[0];
+      if (!file) { preview.style.display='none'; preview.src=''; return; }
+      const url = URL.createObjectURL(file);
+      preview.src = url;
+      preview.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
